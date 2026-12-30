@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pizzaria do João — pizzas artesanais</title>
+<meta name="description" content="Cardápio da Pizzaria do João (estabelecimento fictício).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#inicio">Pizzaria do João</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#tradicionais">Tradicionais</a>
+    <a href="#especiais">Especiais</a>
+    <a href="#bebidas">Bebidas</a>
+    <a href="#contato">Onde estamos</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div>
+      <h1>Pizzaria<br>do João</h1>
+      <p>Massa de fermentação lenta, molho de tomate feito na casa e forno bem quente.</p>
+      <div class="acoes">
+        <a class="btn js-pedido" href="#">Pedir pelo WhatsApp</a>
+        <a class="btn claro" href="#cardapio">Ver cardápio</a>
+      </div>
+    </div>
+    <img src="img/hero.svg" alt="Ilustração de uma pizza com calabresa, manjericão e azeitonas">
+  </section>
+  <div id="cardapio"></div>
+  <section class="contato" id="contato">
+    <div>
+      <h2>Onde estamos</h2>
+      <address>Rua Exemplo, 000 — Bairro Modelo<br>Cidade Fictícia/UF — CEP 00000-000</address>
+      <p><strong>Endereço e telefone de exemplo, não são reais.</strong></p>
+      <a class="btn claro js-pedido" href="#">Fazer pedido</a>
+    </div>
+    <div>
+      <h2>Horários</h2>
+      <dl>
+        <dt>Segunda</dt><dd>Fechado</dd>
+        <dt>Terça a quinta</dt><dd>18h às 23h</dd>
+        <dt>Sexta e sábado</dt><dd>18h às 0h</dd>
+        <dt>Domingo</dt><dd>17h às 23h</dd>
+      </dl>
+      <p>Horários de exemplo.</p>
+    </div>
+  </section>
+</main>
+<footer>Pizzaria do João é um estabelecimento fictício. Preços e imagens são ilustrativos.</footer>
+<dialog id="aviso">
+  <h3>Número de exemplo</h3>
+  <p>Para enviar pedidos de verdade, coloque o número em <code>js/config.js</code>. A mensagem seria:</p>
+  <blockquote id="previa"></blockquote>
+  <form method="dialog"><button class="btn">Fechar</button></form>
+</dialog>
+<script src="js/config.js"></script>
+<script src="js/cardapio.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
